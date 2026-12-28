@@ -9,7 +9,7 @@
 <br/><br/>
 
 <a href="https://github.com/onelpawarai-X/ZYRAXON-AI"><img src="https://img.shields.io/badge/%E2%AD%90%20STAR%20THE%20REPO-0891B2?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Star the repo"/></a>
-<a href="https://zyraxonai.lovable.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20WEBSITE-312E81?style=for-the-badge" alt="Website"/></a>
+<a href="https://zyraxonaix.lovable.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20WEBSITE-312E81?style=for-the-badge" alt="Website"/></a>
 <a href="https://github.com/onelpawarai-X/ZYRAXON-AI/blob/main/MCP%20Hub/ALL%20MCP.md"><img src="https://img.shields.io/badge/%F0%9F%94%8C%208%2C202%20MCP%20SERVERS-8B5CF6?style=for-the-badge" alt="Browse 8,202 MCP servers"/></a>
 <a href="https://github.com/onelpawarai-X/ZYRAXON-AI/issues"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20FEEDBACK-164E63?style=for-the-badge" alt="Open an issue"/></a>
 
@@ -247,7 +247,7 @@ Student, senior engineer, or just curious: **there is a place for you here.**
 
 ### **Think beyond the prompt. Build beyond the answer.**
 
-[**GitHub**](https://github.com/onelpawarai-X/ZYRAXON-AI) · [**Website**](https://zyraxonai.lovable.app/) · [**MCP Hub**](https://github.com/onelpawarai-X/ZYRAXON-AI/tree/main/MCP%20Hub) · [**Agent Ecosystem Hub**](https://agent-ecosystem-hub.lovable.app/)
+[**GitHub**](https://github.com/onelpawarai-X/ZYRAXON-AI) · [**Website**](https://zyraxonaix.lovable.app/) · [**MCP Hub**](https://github.com/onelpawarai-X/ZYRAXON-AI/tree/main/MCP%20Hub) · [**Agent Ecosystem Hub**](https://agent-ecosystem-hub.lovable.app/)
 
 <sub>ZYRAXON AI © 2026 · See the repository for license and terms.</sub>
 
