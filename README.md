@@ -249,7 +249,7 @@ Student, senior engineer, or just curious: **there is a place for you here.**
 
 [**GitHub**](https://github.com/onelpawarai-X/ZYRAXON-AI) · [**Website**](https://zyraxonaix.lovable.app/) · [**MCP Hub**](https://github.com/onelpawarai-X/ZYRAXON-AI/tree/main/MCP%20Hub) · [**Agent Ecosystem Hub**](https://agent-ecosystem-hub.lovable.app/)
 
-<sub>ZYRAXON AI © 2026 · See the repository for license and terms.</sub>
+<sub>© 2026 ZYRAXON AI Ltd., Bangladesh · See the repository for license and terms.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:0891B2,50:312E81,100:030712" width="100%" alt=""/>
 
